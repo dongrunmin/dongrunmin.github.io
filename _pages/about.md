@@ -22,27 +22,29 @@ at the Department of Earth System Science of Tsinghua University. I received the
 
 My current research interests lie in remote sensing and computer vision. My research started from large-scale land cover mapping, aiming to improve resolution and accuracy within fine-grained classification systems through AI techniques. Key technologies in this project include image super-resolution, multi-source data fusion, self-supervised and weakly supervised learning, semantic segmentation, etc. Building on the advancements in land cover mapping products, I am trying to understand the land cover changes on the Earth and the patterns of urban development. My research vision is to leverage AI to establish innovative paradigms for Earth observation applications and derive fresh scientific insights for sustainable human development.
 
-I am looking for self-motivated undergraduate students to join our Master's program starting in 2026. Please feel free to contact me if you are interested!
+I am looking for self-motivated undergraduate students to join our Master's program starting in 2027. Please feel free to contact me if you are interested!
 
-课题组招收2026年入学的硕士生，欢迎有兴趣的同学与我邮件联系！
+课题组招收2027年入学的硕士生，欢迎有兴趣的同学与我邮件联系！
 
 
 # 📝 Publications 
-(\*Corresponding Author)
+(\*Corresponding Author, †Equal Contribution)
 
 - **Runmin Dong**, Shuai Yuan, Litong Feng, Jinxiao Zhang, Weijia Li\*, Mengxuan Chen, Bin Luo, Wayne Zhang, and Haohuan Fu\*. Transferable Image Synthesis for Remote Sensing Semantic Segmentation Via Joint Reference-Semantic Fusion. *Information Fusion*. 2026. (SCI, Q1, IF=15.5)
+- Yunkai Yang, Yudong Zhang, Kunquan Zhang, Jinxiao Zhang, Xinying Chen, Haohuan Fu, **Runmin Dong**\*. Task-Oriented Data Synthesis and Control-Rectify Sampling for Remote Sensing Semantic Segmentation. *IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR**)*. 2026. (CCF-A)
+- Lixian Zhang†, Yi Zhao†, **Runmin Dong**†\*, Jinxiao Zhang, Shuai Yuan, Shilei Cao, Mengxuan Chen, Juepeng Zheng*, Weijia Li, Wayne Zhang, Wei Liu, Litong Feng, Jianxi Huang, and Haohuan Fu*. A2-MAE: A spatial-temporal-spectral unified remote sensing pre-training method based on anchor-aware masked autoencode. *IEEE Transactions on Geoscience and Remote Sensing (**TGRS**). 2026. (SCI, Q1, IF=8.6)
 - Weijia Li, Jinhua Yu, Dairong Chen, Yi Lin, **Runmin Dong**\*, Xiang Zhang, Conghui He, and Haohuan Fu\*. Fine-Grained Building Function Recognition from Street-View Images via Geometry-Aware Semi-Supervised Learning. *International Journal of Applied Earth Observation and Geoinformation (**JAG**)*. 2025. (SCI, Q1, IF=8.6)
-- **Runmin Dong**, Shuai Yuan, Bin Luo, Mengxuan Chen, Jinxiao Zhang, Lixian Zhang, Weijia Li, Juepeng Zheng, Haohuan Fu\*. Building Bridges across Spatial and Temporal Resolutions: Reference-Based Super-Resolution via Change Priors and Conditional Diffusion Model. *IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR**)*, 2024 (CCF-A)
+- **Runmin Dong**, Shuai Yuan, Bin Luo, Mengxuan Chen, Jinxiao Zhang, Lixian Zhang, Weijia Li, Juepeng Zheng, Haohuan Fu\*. Building Bridges across Spatial and Temporal Resolutions: Reference-Based Super-Resolution via Change Priors and Conditional Diffusion Model. *IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR**)*. 2024 (CCF-A)
 - Jinxiao Zhang, **Runmin Dong**\*, Juepeng Zheng, Mengxuan Chen, Lixian Zhang, Yi Zhao, and Haohuan Fu\*. Spatial-Temporal Context Model for Remote Sensing Imagery Compression. *In Proceedings of the 32nd ACM International Conference on Multimedia (**ACM MM**)*. 2024. (CCF-A)
-- Lixian Zhang, **Runmin Dong**\*, Shuai Yuan, Jinxiao Zhang, Mengxuan Chen, Juepeng Zheng, Haohuan Fu\*. DeepLight: Reconstructing High-Resolution Observations of Nighttime Light With Multi-Modal Remote Sensing Data. *In Proceedings of the Thirty-Third International Joint Conference on Artificial Intelligence (**IJCAI**)*. 2024. (CCF-A)
+- Lixian Zhang, **Runmin Dong**\*, Shuai Yuan, Jinxiao Zhang, Mengxuan Chen, Juepeng Zheng, Haohuan Fu\*. DeepLight: Reconstructing High-Resolution Observations of Nighttime Light With Multi-Modal Remote Sensing Data. *In Proceedings of the Thirty-Third International Joint Conference on Artificial Intelligence (**IJCAI**)*. 2024. (CCF-B)
 - Lixian Zhang, Shuai Yuan, **Runmin Dong**\*, Juepeng Zheng, Bin Gan, Dengmao Fang, and Haohuan Fu\*. SWCARE: Switchable learning and connectivity-aware refinement method for multi-city and diverse-scenario road mapping using remote sensing images. *International Journal of Applied Earth Observation and Geoinformation (**JAG**)*. 2024. (SCI, Q1, IF=8.6)
-- **Runmin Dong**, Lichao Mou, Mengxuan Chen, Weijia Li, Xinyi Tong, Shuai Yuan, Lixian Zhang, Juepeng Zheng, Xiaoxiang Zhu, and Haohuan Fu\*. Large-Scale Land Cover Mapping with Fine-Grained Classes via Class-Aware Semi-Supervised Semantic Segmentation. *IEEE International Conference on Computer Vision (**ICCV**)*, 2023 (CCF-A)
+- **Runmin Dong**, Lichao Mou, Mengxuan Chen, Weijia Li, Xinyi Tong, Shuai Yuan, Lixian Zhang, Juepeng Zheng, Xiaoxiang Zhu, and Haohuan Fu\*. Large-Scale Land Cover Mapping with Fine-Grained Classes via Class-Aware Semi-Supervised Semantic Segmentation. *IEEE International Conference on Computer Vision (**ICCV**)*. 2023 (CCF-A)
 - **Runmin Dong**, Lixian Zhang, Weijia Li, Shuai Yuan, Lin Gan, Juepeng Zheng, Haohuan Fu\*, Lichao Mou\*, and Xiao Xiang Zhu\*. An Adaptive Image Fusion Method for Sentinel-2 Images and High-Resolution Images with Long-Time Intervals. *International Journal of Applied Earth Observation and Geoinformation (**JAG**)*. 2023. (SCI, Q1, IF=8.6)
-- **Runmin Dong**, Lichao Mou\*, Lixian Zhang, Haohuan Fu\*, and Xiao Xiang Zhu\*. Real-World Remote Sensing Image Super-Resolution via a Practical Degradation Model and a Kernel-Aware Network. *ISPRS Journal of Photogrammetry and Remote Sensing (**ISPRS**)*, 2022 (SCI, Q1, IF=12.2)
-- **Runmin Dong**, Lixian Zhang and Haohuan Fu\*. RRSGAN: Reference-based Super-Resolution for Remote Sensing Image. *IEEE Transactions on Geoscience and Remote Sensing (**TGRS**)*, 2021 (**ESI Highly Cited Papers**, SCI, Q1, IF=8.6)
-- **Runmin Dong**, Weizhen Fang, Haohuan Fu\*, Lin Gan, Jie Wang, and Peng Gong\*. High-Resolution Land Cover Mapping Through Learning with Noise Correction. *IEEE Transactions on Geoscience and Remote Sensing (**TGRS**)*, 2021. (SCI, Q1, IF=8.6)
-- **Runmin Dong**, Cong Li, Haohuan Fu\*, Jie Wang, Weijia Li, Yi Yao, Lin Gan, Le Yu, and Peng Gong\*. Improving 3-m Resolution Land Cover Mapping Through Efficient Learning from an Imperfect 10-m Resolution Map. *Remote Sensing*, 2020.
-- **Runmin Dong**, Weijia Li\*, Haohuan Fu, Lin Gan, and Maocai Xia. Oil Palm Plantation Mapping from High-Resolution Remote Sensing Images Using Deep Learning. *International Journal of Remote Sensing*, 2019.
+- **Runmin Dong**, Lichao Mou\*, Lixian Zhang, Haohuan Fu\*, and Xiao Xiang Zhu\*. Real-World Remote Sensing Image Super-Resolution via a Practical Degradation Model and a Kernel-Aware Network. *ISPRS Journal of Photogrammetry and Remote Sensing (**ISPRS**)*. 2022 (SCI, Q1, IF=12.2)
+- **Runmin Dong**, Lixian Zhang and Haohuan Fu\*. RRSGAN: Reference-based Super-Resolution for Remote Sensing Image. *IEEE Transactions on Geoscience and Remote Sensing (**TGRS**)*. 2021 (**ESI Highly Cited Papers**, SCI, Q1, IF=8.6)
+- **Runmin Dong**, Weizhen Fang, Haohuan Fu\*, Lin Gan, Jie Wang, and Peng Gong\*. High-Resolution Land Cover Mapping Through Learning with Noise Correction. *IEEE Transactions on Geoscience and Remote Sensing (**TGRS**)*. 2021. (SCI, Q1, IF=8.6)
+- **Runmin Dong**, Cong Li, Haohuan Fu\*, Jie Wang, Weijia Li, Yi Yao, Lin Gan, Le Yu, and Peng Gong\*. Improving 3-m Resolution Land Cover Mapping Through Efficient Learning from an Imperfect 10-m Resolution Map. *Remote Sensing*. 2020.
+- **Runmin Dong**, Weijia Li\*, Haohuan Fu, Lin Gan, and Maocai Xia. Oil Palm Plantation Mapping from High-Resolution Remote Sensing Images Using Deep Learning. *International Journal of Remote Sensing*. 2019.
 
 
 # 🌟 Fundings and Projects
